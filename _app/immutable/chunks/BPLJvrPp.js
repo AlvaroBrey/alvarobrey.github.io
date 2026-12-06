@@ -1,0 +1,1 @@
+import"./B3D5_Kng.js";import{$ as e,C as t,P as n,i as r,m as i,u as a,x as o,z as s}from"./xN5PlCx0.js";var c=t(`<div><!></div>`);function l(t,l){let u=r(l,`class`,3,``);var d=c(),f=s(d);i(f,()=>l.children),e(d),n(()=>a(d,1,`rounded bg-surface shadow ${u()??``}`)),o(t,d)}export{l as t};
